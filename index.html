@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALAM ATELIER — Tailored by Shawaal Alam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;0,6..96,900;1,6..96,500&family=Work+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== TOP UTILITY BAR ===== -->
+<div class="utility-bar">
+  <p>Complimentary tailoring notes on every order — no code needed</p>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a href="#top" class="logo-mark">
+      <span class="logo-tag" aria-hidden="true"></span>
+      <span class="logo-text">ALAM<span class="logo-text-sub">ATELIER</span></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <!-- <a href="#women" class="nav-link">Women</a> -->
+      <a href="#men" class="nav-link">Men</a>
+      <a href="#accessories" class="nav-link">Accessories</a>
+      <a href="#new" class="nav-link">New Arrivals</a>
+      <a href="#footer" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="21" y1="21" x2="16.4" y2="16.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" id="cartToggle" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="search-panel" id="searchPanel">
+    <input type="text" id="searchInput" placeholder="Search the collection" autocomplete="off">
+    <button class="icon-btn" id="searchClose" aria-label="Close search">✕</button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <span class="tag-chip">
+      <span class="tag-hole"></span> AW’26 Collection
+    </span>
+    <h1 class="hero-title">Tailored Lines,<br>Untailored Rules.</h1>
+    <p class="hero-sub">Shawaal Alam's atelier for clothing built on precise cuts and quiet confidence — designed in Karachi, worn everywhere.</p>
+    <div class="hero-actions">
+      <a href="#new" class="btn btn-primary">Shop New Arrivals</a>
+      <a href="#women" class="btn btn-ghost">Explore MENSWEAR</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <img src="https://thumbs.dreamstime.com/b/stylish-men-s-clothes-shop-luxury-accessories-modern-interior-%C3%A3beijing%C3%AF%C2%BCchina-172058991.jpg" alt="Model wearing a tailored coat from the ALAM ATELIER collection">
+    <div class="hero-tag-card">
+      <span class="hero-tag-hole"></span>
+      <span class="hero-tag-label">No. 001</span>
+      <span class="hero-tag-name">The Premium Man's Suits</span>
+      <span class="hero-tag-price">PKR 18,500</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CATEGORY STRIP ===== -->
+<section class="category-strip">
+  <a href="#men" class="cat-card">
+    <img width="" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS-7Q6D4vRsrL8QtbE-E0c0NC8Y7sLDI92tYJnqFuXFA&s=10" alt="Womenswear">
+    <span class="cat-label">MANS</span>
+  </a>
+  <a href="#men" class="cat-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_kHT2939ywo1tAqpjwEWdHKzVjDlz_XVc9h2F4nbNUw&s=10" alt="Menswear">
+    <span class="cat-label">MANS</span>
+  </a>
+  <a href="#accessories" class="cat-card">
+    <img src="https://img.ltwebstatic.com/v4/j/spmp/2025/10/09/8d/17599808013fca06add65ecf4c6f8c3521d081ccd1_thumbnail_405x552.jpg" alt="Accessories">
+    <span class="cat-label">Men Glasses</span>
+  </a>
+</section>
+
+<!-- ===== NEW ARRIVALS ===== -->
+<section class="product-section" id="new">
+  <div class="section-head">
+    <span class="section-eyebrow"><span class="eyebrow-hole"></span>Fresh off the rack</span>
+    <h2 class="section-title">New Arrivals</h2>
+  </div>
+  <div class="product-grid" id="newGrid"></div>
+</section>
+
+<!-- ===== WOMEN ===== -->
+<!-- <section class="product-section alt" id="women">
+  <div class="section-head">
+    <span class="section-eyebrow"><span class="eyebrow-hole"></span>manswear</span>
+    <h2 class="section-title">For Her</h2>
+  </div>
+  <div class="product-grid" id="womenGrid"></div>
+</section> -->
+
+<!-- ===== MEN ===== -->
+<section class="product-section" id="men">
+  <div class="section-head">
+    <span class="section-eyebrow"><span class="eyebrow-hole"></span>Menswear</span>
+    <h2 class="section-title">For Him</h2>
+  </div>
+  <div class="product-grid" id="menGrid"></div>
+</section>
+
+<!-- ===== ACCESSORIES ===== -->
+<section class="product-section alt" id="accessories">
+  <div class="section-head">
+    <span class="section-eyebrow"><span class="eyebrow-hole"></span>Finishing touches</span>
+    <h2 class="section-title">Accessories</h2>
+  </div>
+  <div class="product-grid" id="accGrid"></div>
+</section>
+
+<!-- ===== PROMO BAND ===== -->
+<section class="promo-band">
+  <p class="promo-text">Every piece ships with a hand-signed care tag — Shawaal Alam's mark of quality.</p>
+</section>
+
+<!-- ===== NEWSLETTER / FOOTER ===== -->
+<footer class="site-footer" id="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="logo-text">ALAM<span class="logo-text-sub">ATELIER</span></span>
+      <p class="footer-tagline">Clothing with a tailor's hand and a modern eye. Designed by Shawaal Alam.</p>
+    </div>
+    <form class="newsletter" id="newsletterForm">
+      <label for="newsletterEmail">Join the fitting list</label>
+      <div class="newsletter-row">
+        <input type="email" id="newsletterEmail" placeholder="you@email.com" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </div>
+      <p class="newsletter-note" id="newsletterNote"></p>
+    </form>
+  </div>
+
+  <div class="footer-links">
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <!-- <a href="#women">Women</a> -->
+      <a href="#men">Men</a>
+      <a href="#accessories">Accessories</a>
+      <a href="#new">New Arrivals</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="#">Size Guide</a>
+      <a href="#">Shipping &amp; Returns</a>
+      <a href="#">Track Order</a>
+      <a href="#">FAQs</a>
+    </div>
+    <div class="footer-col">
+      <h4>Atelier</h4>
+      <a href="#">Our Story</a>
+      <a href="#">Craftsmanship</a>
+      <a href="#">Karachi Studio</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Alam Atelier. Founded by Shawaal Alam.</span>
+    <span>Made in Karachi, worn everywhere.</span>
+  </div>
+</footer>
+
+<!-- ===== CART DRAWER ===== -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-drawer-head">
+    <h3>Your Bag <span id="cartDrawerCount">(0)</span></h3>
+    <button class="icon-btn" id="cartClose" aria-label="Close cart">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty" id="cartEmpty">Your bag is empty — every good outfit starts somewhere.</p>
+  </div>
+  <div class="cart-summary">
+    <div class="cart-row"><span>Subtotal</span><span id="cartSubtotal">PKR 0</span></div>
+    <div class="cart-row cart-row-muted"><span>Shipping</span><span>Calculated at checkout</span></div>
+    <button class="btn btn-primary btn-full" id="checkoutBtn">Checkout</button>
+  </div>
+</aside>
+
+<!-- ===== QUICK VIEW MODAL ===== -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="quick-view" id="quickView" role="dialog" aria-modal="true">
+    <button class="icon-btn modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div class="qv-image">
+      <img id="qvImage" src="" alt="">
+      <span class="qv-badge" id="qvBadge"></span>
+    </div>
+    <div class="qv-details">
+      <span class="qv-category" id="qvCategory"></span>
+      <h3 id="qvName"></h3>
+      <p class="qv-price" id="qvPrice"></p>
+      <p class="qv-desc" id="qvDesc"></p>
+
+      <div class="qv-option">
+        <span class="qv-option-label">Size</span>
+        <div class="size-pills" id="sizePills"></div>
+      </div>
+
+      <div class="qv-qty">
+        <span class="qv-option-label">Quantity</span>
+        <div class="qty-control">
+          <button id="qtyMinus" aria-label="Decrease quantity">−</button>
+          <span id="qtyValue">1</span>
+          <button id="qtyPlus" aria-label="Increase quantity">+</button>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-full" id="addToCartBtn">Add to Bag</button>
+      <p class="qv-note">Free exchanges within 14 days · Hand-finished seams</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
